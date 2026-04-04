@@ -1,6 +1,6 @@
-# 📌 Python Project Management CLI Tool
+#  Python Project Management CLI Tool
 
-## 📖 Overview
+##  Overview
 This project is a Python-based Command-Line Interface (CLI) application designed to manage users, projects, and tasks in a simulated multi-user project tracking system.
 
 ![alt text](image.png)   ![alt text](image-1.png)  ![alt text](image-2.png)
@@ -15,9 +15,9 @@ The application allows administrators to:
 
 ---
 
-## 🚀 Features
+##  Features
 
-### 👤 User Management
+###  User Management
 - Add new users
 - List all users
 
