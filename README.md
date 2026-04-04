@@ -78,7 +78,7 @@ This project uses OOP principles:
 ### 1. Clone the repository
 
 ```
-git clone <your-repo-url>
+git clone https://github.com/penina26/project-tracker-cli
 cd project-tracker-cli
 ```
 
