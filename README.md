@@ -3,7 +3,7 @@
 ## 📖 Overview
 This project is a Python-based Command-Line Interface (CLI) application designed to manage users, projects, and tasks in a simulated multi-user project tracking system.
 
-![alt text](image.png)   ![alt text](image-1.png) ![alt text](image-2.png)
+![alt text](image.png)   ![alt text](image-1.png)  ![alt text](image-2.png)
 
 The application allows administrators to:
 - Create and manage users
@@ -21,30 +21,30 @@ The application allows administrators to:
 - Add new users
 - List all users
 
-### 📁 Project Management
+###  Project Management
 - Assign projects to users
 - List all projects
 - Filter projects by user
 
-### ✅ Task Management
+###  Task Management
 - Add tasks to projects
 - Assign contributors to tasks
 - Mark tasks as complete
 - View tasks per project
 
-### 💾 Data Persistence
+###  Data Persistence
 - Save data to a local JSON file
 - Load data automatically on startup
 - Handles missing or corrupted files
 
-### 🖥️ CLI Interface
+###  CLI Interface
 - Built using `argparse`
 - Supports multiple subcommands
 - Provides helpful terminal feedback
 
 ---
 
-## 🧠 Object-Oriented Design
+##  Object-Oriented Design
 
 This project uses OOP principles:
 
@@ -63,7 +63,7 @@ This project uses OOP principles:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python 3.10+
 - `argparse` (CLI handling)
@@ -73,7 +73,7 @@ This project uses OOP principles:
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the repository
 
@@ -95,7 +95,7 @@ pip install -r requirements.txt
 
 ```
 
-## ▶ Usage
+##  Usage
 
 **Add a User** <br>
 ```
@@ -140,7 +140,7 @@ python main.py list-tasks 1
 python main.py complete-task 1 1
 ```
 
-## 🧪 Testing
+##  Testing
 
 Run tests using:
 
@@ -149,7 +149,7 @@ python -m pytest
 ```
 
 
-## 📂 Project Structure
+##  Project Structure
 ```
 
 project-tracker-cli/
@@ -178,15 +178,15 @@ project-tracker-cli/
 ```
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
-Edit and delete users/projects/tasks
+- Edit and delete users/projects/tasks
 
-Add due dates to tasks
+- Add due dates to tasks
 
-Add search functionality
+- Add search functionality
 
-Improve validation and logging
+- Improve validation and logging
 
-Build a web interface (Flask or Django)
+- Build a web interface (Flask or Django)
 
