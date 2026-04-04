@@ -94,7 +94,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 
 ```
-
+---
 ##  Usage
 
 **Add a User** <br>
@@ -139,7 +139,7 @@ python main.py list-tasks 1
 ```
 python main.py complete-task 1 1
 ```
-
+---
 ##  Testing
 
 Run tests using:
@@ -147,7 +147,7 @@ Run tests using:
 ```
 python -m pytest
 ```
-
+---
 
 ##  Project Structure
 ```
