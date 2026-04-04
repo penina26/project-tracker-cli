@@ -1,8 +1,8 @@
 class Task:
     _id_counter = 1 # Class variable used to auto-generate task IDs
-    #create  the construct of the class task
+    #create  the constructor of the class task
     def __init__(self, title: str, contributors=None, completed: bool = False, task_id: int = None):
-        # Set the task title using the setter below
+        # Set the task title using the setter 
         self.title = title
 
         # If contributors are not provided, use an empty list

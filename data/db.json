@@ -1,4 +1,32 @@
 {
-    "users": [],
-    "projects": []
+    "users": [
+        {
+            "id": 2,
+            "name": "Alice",
+            "email": "alice@example.com"
+        },
+        {
+            "id": 3,
+            "name": "penina",
+            "email": "wpenina@gmail.com"
+        }
+    ],
+    "projects": [
+        {
+            "id": 2,
+            "name": "App",
+            "owner_id": 2,
+            "tasks": [
+                {
+                    "id": 1,
+                    "title": "Build CLI parser",
+                    "contributors": [
+                        "Penina",
+                        "Brian"
+                    ],
+                    "completed": true
+                }
+            ]
+        }
+    ]
 }
